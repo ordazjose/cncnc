@@ -1,0 +1,43 @@
+:root {
+    /* Tamaños de texto */
+    --texto-pequeño: 0.8rem;
+    --texto-mediano: 1rem;
+    --texto-grande: 1.2rem;
+
+    /* Colores */
+    --color-primario: #f6fafd;
+    --color-secundario: #b3cfe5;
+    --color-fondo: #00245f;
+
+    /* Tema claro */
+    --fondo: linear-gradient(135deg, #c9b6ff 0%, #8ec5ff 100%);
+    --texto: #222;
+    --sidebar: #e4dcf5;
+    --sidebar-hover: #ffffff;
+    --topbar: #ffffff;
+}
+
+[data-theme='oscuro'] {
+    --fondo: linear-gradient(135deg, #1b1042 0%, #0b2a6b 100%);
+    --texto: #f2f2f2;
+    --sidebar: #2a2342;
+    --sidebar-hover: #3b3260;
+    --topbar: #12244f;
+}
+
+/* Estilos globales */
+body {
+    background: var(--fondo);
+    background-attachment: fixed;
+    color: var(--texto);
+    margin: .10rem;
+    padding: .10rem;
+    min-height: 100vh;
+    transition: color 0.3s;
+}
+
+h1 {
+    font-size: 5rem;
+    color: var(--texto);
+    letter-spacing: 0.3rem;
+}

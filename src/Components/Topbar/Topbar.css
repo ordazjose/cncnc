@@ -1,0 +1,91 @@
+.topbar {
+  height: var(--alto-cabecera, 88px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(16px, 3vw, 40px);
+  border-bottom: 2px solid var(--color-borde);
+}
+
+.hamburguesa {
+  background: none;
+  border: none;
+  color: var(--color-primario);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.hamburguesa:hover {
+  background: var(--color-borde);
+}
+
+.topbar-derecha {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.topbar-user {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* círculo del botón de usuario */
+.topbar-user-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: var(--color-secundario);
+  border: 1px solid var(--color-borde);
+  color: var(--color-terciario);
+}
+
+.topbar-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 190px;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  background: var(--color-secundario);
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+.topbar-menu a,
+.topbar-menu button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  color: var(--color-terciario);
+  background: none;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.topbar-menu a:hover,
+.topbar-menu button:hover {
+  background: var(--color-borde);
+}
+
+/* con el menú abierto, el botón hamburguesa del topbar sobra */
+.menu-abierto .topbar > .hamburguesa {
+  display: none;
+}

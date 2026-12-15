@@ -1,0 +1,57 @@
+:root {
+    /* Tamaños de texto */
+    --texto-pequeño: 0.8rem;
+    --texto-mediano: 1rem;
+    --texto-grande: 1.2rem;
+
+    /* Colores */
+    --color-primario: #f6fafd;
+    --color-secundario: #b3cfe5;
+    --color-fondo: #00245f;
+
+    /* Tema claro */
+    --fondo: linear-gradient(135deg, #c9b6ff 0%, #8ec5ff 100%);
+    --texto: #222;
+    --texto-suave: #55607a;
+    --sidebar: #e4dcf5;
+    --sidebar-hover: #ffffff;
+    --topbar: #ffffff;
+    --panel: #ffffff;
+    --borde: rgba(0, 0, 0, 0.1);
+    --acento: #2f80ff;
+    --acento-claro: #5aa2ff;
+    --positivo: #16a34a;
+    --negativo: #dc2626;
+}
+
+[data-theme='oscuro'] {
+    --fondo: linear-gradient(135deg, #040a1c 0%, #0a1a3f 100%);
+    --texto: #ffffff;
+    --texto-suave: #8aa0c8;
+    --sidebar: #0b1633;
+    --sidebar-hover: #14295c;
+    --topbar: #0b1633;
+    --panel: #0d1b3d;
+    --borde: rgba(80, 140, 255, 0.2);
+    --acento: #2f80ff;
+    --acento-claro: #5aa2ff;
+    --positivo: #22c55e;
+    --negativo: #ef4444;
+}
+
+/* Estilos globales */
+body {
+    background: var(--fondo);
+    background-attachment: fixed;
+    color: var(--texto);
+    margin: .10rem;
+    padding: .10rem;
+    min-height: 100vh;
+    transition: color 0.3s;
+}
+
+h1 {
+    font-size: 5rem;
+    color: var(--texto);
+    letter-spacing: 0.3rem;
+}

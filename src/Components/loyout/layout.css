@@ -1,0 +1,28 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-area {
+  flex: 1;
+  min-width: 0;
+}
+
+.content {
+  padding: clamp(16px, 3vw, 40px);
+  max-width: 1400px;
+}
+
+.overlay {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .menu-abierto .overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 20;
+  }
+}
